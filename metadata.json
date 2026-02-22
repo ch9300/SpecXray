@@ -1,0 +1,5 @@
+{
+  "name": "PDF Style Inspector",
+  "description": "A professional tool for designers to reverse-engineer design specifications from PDF documents. Extracts typography, color palettes, and layout tokens using PDF.js — fully local, no server required.",
+  "requestFramePermissions": []
+}
